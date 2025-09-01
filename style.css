@@ -1,0 +1,318 @@
+.home{
+    
+    height: 100px;
+    width: 100px;
+}
+.clr{
+    background-color: black;
+    margin-left: 114px;
+    margin-right: 70px;
+    height: 100%;
+    width: 100%;
+    
+}
+.avtr{
+    height: 145px;
+    margin-left: -8px;
+    margin-top: -6px;
+    width: 107%;
+}
+.left{
+    margin-left: -51px;
+    margin-right: 125px;
+}
+.h{
+    color: white;
+    margin-left: 446px;
+    margin-top: 65px;
+    font-size: -webkit-xxx-large;
+}
+.p{
+    color: white;
+    margin-left: 472px;
+    margin-top: 23px;
+}
+.icon{
+    margin-left: -36px;
+    width: 128px;
+}
+.man{
+    MARGIN-LEFT: 125PX;
+}
+.colr{
+    background-color: darkgrey;
+    font-size: 12px !important;
+    overflow: auto;
+    width: 114px;
+    text-align: center;
+    
+}
+.name{
+    color: white;
+    margin-left: 125px;
+    margin-top: 29px;
+}
+.hr{
+    background-color: white;
+    width: 202px;
+    margin-left: 124px;
+
+}
+.napa{
+    color: white;
+    margin-left: 124px;
+    text-align: justify;
+}
+.skill{
+    margin-left: 126px;
+    margin-top: 46px;
+    letter-spacing: 11px;
+    color: white;
+    
+}
+.box1{
+    height: 26px;
+    margin-left: 117px;
+    margin-top: 30px;
+    
+}
+
+
+.box2{
+    background-color: white;
+    width: 91%;
+    margin-left: 115px;
+    height: 119px;
+    margin-top: 62px;
+    
+}
+.ele{
+    font-size: 24px !important;
+    padding-top: 34px;
+    margin-left: 128px;
+}
+.part{
+    margin-top: -38px;
+    margin-left: 117px;
+}
+.fiv{
+    font-size: 24px !important;
+    margin-top: -67px;
+    margin-left: 351px;
+}
+.pro{
+    margin-top: -38px;
+    margin-left: 322px;
+}
+.eig{
+    font-size: 24px !important;
+    margin-top: -67px;
+    margin-left: 636px;
+}
+.happy{
+    margin-top: -39px;
+    margin-left: 610px;
+}
+.one{
+    font-size: 24px !important;
+    margin-top: -67px;
+    margin-left: 887px;
+}
+.meet{
+    margin-top: -38px;
+    margin-left: 882px;
+}
+.resume{
+    margin-top: 35px;
+    margin-left: 114px;
+    padding: 12px;
+}
+.box3{
+    text-align: center;
+    background-color: lightgray;
+    height: 515px;
+    color: black;
+}
+.box4{
+    text-align: center;
+    background-color: lightgray;
+    color:  black;
+    height: 515px;
+    margin-top: 147px;
+}
+.hr2{
+    background-color: gray;
+    margin-left: -38px;
+}
+.basic{
+    background-color: grey;
+    height: 69px;
+    padding: 11px;
+    font-size: xx-large;
+    margin-left: -39px;
+}
+.shift{
+    margin-left: 94px;
+    margin-top: 32px;
+}
+.shift1{
+    margin-left: 647px;
+    margin-top: -676px;
+}
+.space{
+    padding: 7px;
+    margin-top: 10px;
+}
+.up{
+    color: black;
+    background-color: white;
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+    padding: 14px;
+}
+.box4:hover{
+    background-color: white;
+    color: black;
+}
+.box3:hover{
+    background-color: white;
+    color: black;
+}
+.up:hover{
+    background-color: black;
+    color: white;
+}
+.band{
+    margin-left: 111px;
+    border-radius: 50%;
+    height: 83px;
+    margin-top: 17px;
+    vertical-align: middle;
+    width: 89px;
+}
+.band1{
+    margin-left: 221px;
+    margin-top: -69px;
+    color: white;
+}
+.band2{
+    margin-left: 219px;
+    margin-top: -10px;
+    color: white;
+}
+.be{
+    border-radius: 52%;
+    vertical-align: middle;
+    height: 100px;
+    margin-left: 107px;
+    margin-top: 27px;
+}
+.be1{
+    margin-left: 221px;
+    margin-top: -80px;
+    color: white;
+}
+.be2{
+    margin-left: 219px;
+    margin-top: -10px;
+    color: white;
+}
+.photo{
+    color: white;
+    margin-left: 8pc;
+    margin-top: 165px;
+}
+.wedding{
+    margin-left: 113px;
+    margin-top: 27px;
+    height: 301px;
+    width: 100%;
+
+}
+.water{
+    height: 447px;
+    margin-left: 95px;
+    margin-top: 27px;
+    width: 100%;
+}
+.rock{
+    margin-left: 113px;
+    margin-top: 13px;
+    height: 817px;
+    width: 100%;
+}
+.chef{
+    height: 332px;
+    margin-left: 94px;
+    margin-top: 15px;
+    width: 100%;
+}
+.wed2{
+    height: 326px;
+    margin-left: 96px;
+    margin-top: 12px;
+    width: 100%;
+
+}
+.hr3{
+    background-color: white;
+    width: 170px;
+    margin-left: 125px;
+}
+.sail{
+    height: 357px;
+    margin-left: 112px;
+    margin-top: 10px;
+    width: 100%;
+
+}
+.shetan{
+    margin-left: 96px;
+    margin-top: 11px;
+    height: 401px;
+    width: 100%;
+}
+.map{
+    margin-left: 133px;
+    margin-top: 14px;
+}
+.known{
+    margin-left: 124px;
+    color: white;
+    margin-top: 51px;
+}
+.but1{
+    margin-left: 121px;
+    width: 95%;
+    height: 45px;
+}
+.but2{
+    margin-left: 121px;
+    width: 95%;
+    height: 45px;
+    margin-top: 17px;
+}
+.sub{
+    margin-left: 120px;
+    margin-top: 18px;
+    padding: 12px;
+}
+.foot{
+    height: 310px;
+}
+.face{
+    margin-left: 122px;
+    margin-top: 101px;
+    font-size: x-large;
+    color: grey;
+}
+.inst{
+    margin-left: 2px;
+    font-size: x-large;
+    color: grey;
+}
+.last{
+    margin-left: 120px;
+    color: white;
+    margin-top: 19px;
+}
